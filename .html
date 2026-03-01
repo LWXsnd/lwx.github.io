@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>文脉寻踪非遗寻访团——社会实践成果展</title>
+<style>
+/* 全局样式 */
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif}
+body{background-color:#f7f6f2;color:#333;line-height:1.7}
+.container{max-width:1000px;margin:0 auto;padding:40px 20px}
+
+/* 导航栏样式 */
+.nav-header{text-align:center;margin-bottom:40px}
+.main-title{font-size:28px;font-weight:bold;color:#8c5c3a;margin-bottom:10px}
+.sub-title{font-size:16px;color:#666;margin-bottom:20px}
+.nav-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:15px;margin-bottom:30px}
+.nav-item{background:white;padding:15px;border-radius:8px;text-align:center;transition:0.3s}
+.nav-item:hover{transform:translateY(-5px);box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+.nav-item a{text-decoration:none;color:#8c5c3a;font-weight:bold;font-size:15px;display:block}
+
+/* 内容区块样式 */
+.content-section{display:none;background:white;padding:40px;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.05);margin-bottom:30px}
+.content-section.active{display:block}
+.section-title{font-size:24px;color:#8c5c3a;margin-bottom:10px;text-align:center}
+.section-info{font-size:14px;color:#666;margin-bottom:20px;text-align:center}
+.content-text{line-height:1.8;margin-bottom:20px}
+.img-box{text-align:center;margin:25px 0}
+.img-box img{max-width:100%;height:auto;border-radius:6px}
+.back-btn{display:inline-block;margin-bottom:15px;color:#8c5c3a;text-decoration:none}
+
+/* 专题报告样式 */
+.report-title{text-align:center;font-size:24px;color:#8c5c3a;margin-bottom:10px}
+.report-author{text-align:center;font-size:14px;color:#666;margin-bottom:30px}
+.report-subtitle{color:#8c5c3a;margin:25px 0 10px;font-size:18px}
+
+/* 页脚样式 */
+.footer{text-align:center;margin-top:50px;color:#999;font-size:14px}
+</style>
+<script>
+// 切换内容区块的逻辑
+function showSection(id) {
+    // 隐藏所有区块
+    const sections = document.querySelectorAll('.content-section');
+    sections.forEach(section => {
+        section.classList.remove('active');
+    });
+    // 显示选中的区块
+    document.getElementById(id).classList.add('active');
+    // 滚动到顶部
+    window.scrollTo(0, 0);
+}
+</script>
+</head>
+<body>
+<div class="container">
+    <!-- 导航头部 -->
+    <div class="nav-header">
+        <div class="main-title">文脉寻踪非遗寻访团</div>
+        <div class="sub-title">2026年大学生“返家乡”社会实践成果展示</div>
+        
+        <!-- 导航菜单 -->
+        <div class="nav-list">
+            <div class="nav-item"><a href="javascript:showSection('home')">主页</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day1')">1月25日 启动会</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day2')">1月26日 硬木雕刻·都塔尔与达卜</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day3')">1月27日 灯歌·古典鸡</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day4')">1月28日 舞狮·虎头鞋</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day5')">1月30日 巨野工笔牡丹画</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day6')">1月31日 上灯节·年味</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day7')">2月1日 牡丹画产业</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day8')">2月2日 满族烧鸽子</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day9')">2月3日 黄河文化博物馆</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day10')">2月4日 汝窑非遗</a></div>
+            <div class="nav-item"><a href="javascript:showSection('day11')">2月5日 宣威火腿</a></div>
+        </div>
+    </div>
+
+    <!-- 主页内容 -->
+    <div id="home" class="content-section active">
+        <div class="content-text">
+            <p>“文脉寻踪非遗寻访团”以“探访非遗活态传承，弘扬民族文化自信”为主题，于2026年1月—2月开展跨地域线上线下联动实践。团队成员遍布河北、新疆、山东、吉林、陕西、云南、河南、广西、湖北、安徽等地，深入家乡非遗现场，调研传统技艺、年俗文化、美食非遗、民间艺术等项目，用脚步丈量文化根脉，用镜头记录传承故事。</p>
+            <br>
+            <p>本次实践以云端协作+实地走访相结合，形成全国联动、多点同步的调研模式，展现中华文脉的多样性与生命力，彰显新时代青年传承非遗、坚定文化自信的使命担当。</p>
+        </div>
+    </div>
+
+    <!-- 1月25日 启动会 -->
+    <div id="day1" class="content-section">
+        <div class="section-title">1月25日｜线上启动会</div>
+        <div class="section-info">团队：文脉寻踪非遗寻访团｜地点：线上腾讯会议</div>
+        <div class="content-text">
+            <p>2026年1月25日，文脉寻踪非遗寻访团通过腾讯会议相聚云端，正式启动本次非遗寻访实践活动。本次活动以“探访非遗活态传承，弘扬民族文化自信”为核心主题，不仅是一次大学生三下乡社会实践，更是一场走近历史、对话传统、追寻民族文化根脉的文化旅程。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d500cec9c.webp" alt="81ab0fbec1b12dbd9ede33949b0d759.jpg" title="81ab0fbec1b12dbd9ede33949b0d759.jpg" />"" alt="线上启动会截图"></div>
+            <p>会议明确了本次非遗寻访的整体目标、调研方向与团队分工，要求各小组各司其职、紧密联动，形成高效协作的实践合力。团队约定每日实践结束后进行线上复盘，同步调研信息、及时调整计划，所有访谈记录、影像素材与文稿内容均需团队共同审议，确保内容真实准确，充分尊重非遗传承人与传统技艺。</p>
+            <p>会议着重强调安全与纪律底线：全体成员需时刻注意人身与财产安全，坚持集体行动；面对传承人与居民保持尊重与真诚；参观场馆保持安静、爱护展品；参与活动避开拥挤区域，将安全放在首位。</p>
+            <p>从云端筹划到实地探访，团队将以脚步丈量文化脉络，以真心感受传承温度，在沉浸式文化体验中筑牢青年一代的文化自信与使命担当。</p>
+        </div>
+    </div>
+
+    <!-- 1月26日 硬木雕刻·都塔尔与达卜-->
+    <div id="day2" class="content-section">
+        <div class="section-title">1月26日｜硬木雕刻·都塔尔与达卜</div>
+        <div class="section-info">地点：河北武邑、新疆鄯善</div>
+        <div class="content-text">
+            <p>2026年1月26日，文脉寻踪非遗寻访团以“赓续中华文脉”为主题，成员立足家乡，在河北、新疆、山东、吉林、陕西、云南、河南、广西、湖北、安徽等地同步开展非遗调研与年俗采集，以线上会议统筹任务、共享进展。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d5cf60d6e.webp" alt="1772344851176.png" title="1772344851176.png" />"武邑硬木雕刻"></div>
+            <p>王嘉成走进武邑县硬木雕刻家具博物馆，参观“九龙壁”等经典作品，完整记录武邑硬木雕刻从纹样设计到成品制作的全流程。通过访谈传承人，深入了解技艺家族传承谱系与依托电商平台的创新发展模式。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d5cf30c97.webp" alt="1772344838906.png" title="1772344838906.png" />"新疆都塔尔与达卜手鼓"></div>
+            <p>伊斯坎代尔·艾买提深入新疆鄯善乡镇，走访民间艺人家庭，触摸都塔尔琴身纹饰，聆听达卜手鼓清音，系统记录乐器选材、制作工艺与演奏技巧。他在节庆演奏中深刻体会到，民族乐器不仅是音律载体，更是维吾尔族情感交流与文化记忆的重要纽带。</p>
+            <p>团队以线上为桥，联结八方文脉，在文化差异中看见中华文化的丰富多元，在传承共性中感受文脉温度，进一步坚定了守护文化根脉、弘扬民族文化自信的信念。</p>
+        </div>
+    </div>
+
+    <!-- 1月27日 灯歌·古典鸡 -->
+    <div id="day3" class="content-section">
+        <div class="section-title">1月27日｜宣化灯歌·岑溪古典鸡</div>
+        <div class="section-info">地点：湖北大悟、广西岑溪</div>
+        <div class="content-text">
+            <p>2026年1月27日，寻访团围绕“赓续中华文脉”主题，在全国多地同步开展非遗考察与传统节俗搜集，依托线上平台实现跨地域协同调研与实时互动。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d6c18f659.webp" alt="1772345050338.png" title="1772345050338.png" />"宣化灯歌"></div>
+            <p>苏绍杰深入孝感大悟县，观摩宣化灯歌“开灯”“游灯”等传统环节，系统记录曲牌、舞蹈、服饰与道具体系，与传承人交流灯歌的历史传承、校园普及与文旅融合创新路径。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d6c1cd917.webp" alt="1772345068174.png" title="1772345068174.png" />"岑溪古典鸡非遗工坊"></div>
+            <p>梁栩走进岑溪古典鸡非遗工坊，全程跟踪选育、养殖、古法烹制全流程，追溯这项美食技艺的地方饮食演变历史，了解其品牌建设与文旅融合的创造性转化成果。</p>
+            <p>团队以云端协作连接乡土文化现场，在实地观察与深度访谈中完成跨地域文化对话，真切感受中华文脉深沉而活跃的生命力，增强了青年传承文化遗产的责任感。</p>
+        </div>
+    </div>
+
+    <!-- 1月28日 舞狮·虎头鞋-->
+    <div id="day4" class="content-section">
+        <div class="section-title">1月28日｜舞狮传承·硬木雕刻续访</div>
+        <div class="section-info">地点：陕西宁陕、河北武邑</div>
+        <div class="content-text">
+            <p>2026年1月28日，寻访团以线上线下联动模式，在全国多地同步开展非遗调研与春节民俗记录，实时共享资料、高效协作。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d72149bf4.webp" alt="1772345169566.png" title="1772345169566.png" />"舞狮训练现场"></div>
+            <p>沈鑫深入家乡舞狮训练现场，举起狮头、苦练马步与桩上平衡，聆听老师傅“鼓点是山林风，锣声是溪涧响”的技艺精髓。舞狮在家族与村社代代相传，青年师兄用短视频传播，让传统锣鼓声跨越地域，打动更多乡亲。</p>
+            <p>本次实践让成员真切触摸到舞狮的文化脉搏：它是深植泥土的文化根，也是伸向云端的新生枝。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d97644539.webp" alt="1772345789813.png" title="1772345789813.png" />"虎头鞋记录"></div>
+            <p>团队成员走进鲁山县的风土之中，深入寻访了非遗项目鲁山虎头鞋的文化传承。鲁山虎头鞋包含打袼褙、纳鞋底、绣虎脸、缀胡须等二十余道严谨工序，“虎鼻竖线”“眉心王字”等纹样均承载着祈福纳吉的古老民俗寓意，鲁山虎头鞋以手工缝制、虎型饱满、寓意吉祥为特色，承载着豫西民间女红技艺、育儿民俗与文化祝福，是中原地区民俗文化与非遗传承的重要符号。
+</p>
+        </div>
+    </div>
+
+    <!-- 1月30日 巨野工笔牡丹画 -->
+    <div id="day5" class="content-section">
+        <div class="section-title">1月30日｜巨野工笔牡丹画</div>
+        <div class="section-info">地点：山东菏泽巨野县书画院</div>
+        <div class="content-text">
+            <p>2026年1月30日，寻访团以“探寻非遗传承脉络，厚植民族文化自信”为主题，奔赴各地开展非遗探访与年俗挖掘，以线上平台打破地域阻隔，实现高效联动。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d9af350f8.webp" alt="1772345845026.png" title="1772345845026.png" />"巨野工笔牡丹画创作"></div>
+            <p>寇学奥在巨野县书画院考察国家级非遗工笔牡丹画，观摩勾线、皴擦、染色、托裱全流程，直观学习“勾填色法”“三矾九染”等核心技法。传承人介绍：“远看是花，近看是线，功夫全在看不见的地方。”</p>
+            <p>巨野牡丹画已形成“画院引领、培训育人、农户参与”的活态传承生态，不仅传承绘画技艺，更构建了完整的传承与产业体系，让非遗真正扎根民间、服务生活。</p>
+            <p>队员们沉浸式领略非遗匠心，与传承人交心相知，感知非遗代代相传的鲜活面貌，从多元文化肌理中领略中华优秀传统文化的深厚底蕴，坚定守护非遗、践行文化自信的初心。</p>
+        </div>
+    </div>
+
+    <!-- 1月31日 上灯节·年味 -->
+    <div id="day6" class="content-section">
+        <div class="section-title">1月31日｜上灯节·非遗年味</div>
+        <div class="section-info">地点：广西岑溪、山东巨野</div>
+        <div class="content-text">
+            <p>2026年1月31日，寻访团以探访非遗活态传承为主题，队员在各自家乡同步开展非遗探访与年俗搜集，依托线上平台实现跨地域实时交流。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3d9de31924.webp" alt="1772345893735.png" title="1772345893735.png" />"上灯节狮头与锣鼓"></div>
+            <p>年味渐浓，梁栩走进家乡庙堂，见证上灯节的筹备场景：梁架间悬挂的狮头蓄满节庆气韵，锣鼓乐器内侧贴着记录年代与匠人的红纸，这是三代人跨越时光的文化握手。静默的道具在余晖中等待唤醒，象征着古老节日生生不息的心跳。</p>
+            <p>文化传承并非对过去的复刻，而是以传统为基因，在当代土壤中持续生长、焕发新生。</p>
+            <p>队员们走进非遗一线，用镜头定格文化瞬间，与传承人倾心交流，完成跨越山海的文化对话。在各具韵味的文化风貌中，大家深刻感受中华优秀传统文化的生命力，坚定守护遗产、传承文脉、筑牢自信的使命担当。</p>
+        </div>
+    </div>
+
+    <!-- 2月1日 牡丹画产业 -->
+    <div id="day7" class="content-section">
+        <div class="section-title">2月1日｜工笔牡丹画产业化传承</div>
+        <div class="section-info">地点：山东巨野</div>
+        <div class="content-text">
+            <p>2026年2月1日，文脉寻踪非遗寻访团深入民间探访非遗瑰宝，搜集家乡年俗文化，以专属线上平台实现跨地域高效协作。</p>
+                    <p>寇学奥走进巨野工笔牡丹画产业基地，看到一套完整的文化生产体系有序运转。画师们分工协作，以铁线描、三矾九染等古法创作，通过“画院+基地+农户”模式，实现技艺的系统化传承与大众化普及。</p>
+            <p>巨野牡丹画实现了高效产业转化：经典纹样开发文创、电商直播吸引数万观众、与家居品牌合作走向生活美学，数字版权平台更让传统艺术获得现代化保护。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3da244058d.webp" alt="1772345963829.png" title="1772345963829.png" />"牡丹画文创产品"></div>
+            <p>队员们近距离欣赏匠心绝活，倾听传承故事，见证非遗融入日常、代代相传的鲜活生机。这不仅是技艺研学之旅，更是与守艺人的心灵共鸣之旅，让青年学子深刻理解非遗活态传承的时代价值。</p>
+        </div>
+    </div>
+
+    <!-- 2月2日 满族烧鸽子 -->
+    <div id="day8" class="content-section">
+        <div class="section-title">2月2日｜伊通满族烧鸽子</div>
+        <div class="section-info">地点：吉林伊通满族自治县</div>
+        <div class="content-text">
+            <p>2026年2月2日，寻访团以“探寻非遗传承脉络，厚植民族文化自信”为主题，开展非遗实地探访与年俗挖掘，本次聚焦吉林省级非遗——伊通满族烧鸽子。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3da5ecb170.webp" alt="1772346023062.png" title="1772346023062.png" />"伊通满族烧鸽子"></div>
+            <p>伊通满族烧鸽子2011年列入吉林省非物质文化遗产名录，是满族传统美食代表，承载着满族饮食文化与民俗记忆。队员拜访“伊通烧鸽王”非遗传承人，了解技艺起源、历史传承与文化精神地位。</p>
+            <p>在传承人指引下，队员走进后厨，直观观摩烧鸽子制作全流程，感受其独特工艺特色与风味精髓，完成全方位调研记录。</p>
+            <p>本次实践让队员触摸到美食非遗代代相传的鲜活面貌，深切感知中华饮食文化的深厚底蕴与生命力，更加坚定青年一代守护美食非遗、践行文化自信的初心与担当。</p>
+        </div>
+    </div>
+
+    <!-- 2月3日 黄河文化博物馆 -->
+    <div id="day9" class="content-section">
+        <div class="section-title">2月3日｜芮城博物馆·黄河文脉</div>
+        <div class="section-info">地点：山西芮城博物馆</div>
+        <div class="content-text">
+            <p>2026年2月3日，铁道工程学院文脉寻踪非遗寻访团采用“线上统筹+线下实践”模式，在全国多地同步开展非遗寻访与节俗搜集，实现跨地域高效推进。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3da8949d35.webp" alt="1772346064702.png" title="1772346064702.png" />"芮城博物馆馆藏文物"></div>
+            <p>队员走进芮城博物馆——黄河文化发祥地、中华文脉摇篮。馆藏文物清晰展现华夏文明早期技术脉络与精神内核：从仰韶彩陶质朴纹饰，到商周青铜精密铸造，器物演变反映早期技术与社会结构升级。</p>
+            <p>彩陶几何纹饰体现古人对自然的观察与抽象表达，青铜礼器则标志社会等级与礼仪规范的成熟。文脉源头的价值，不仅在于物质创造，更在于奠定民族思维特质的技术突破与制度创新。</p>
+            <p>博物馆以古今对话的展陈方式，让文明基因在器物中凝固，在当代阐释中重生。队员在实地观察与深度感悟中，体会中华文脉的鲜活力量，强化新时代青年传承文化遗产、筑牢文化自信的使命。</p>
+        </div>
+    </div>
+
+    <!-- 2月4日 汝窑非遗 -->
+    <div id="day10" class="content-section">
+        <div class="section-title">2月4日｜汝窑天青·宋代美学</div>
+        <div class="section-info">地点：河南平顶山汝州窑址</div>
+        <div class="content-text">
+            <p>2026年2月4日，寻访团前往河南汝州，探访中国汝窑非遗生产现场，探寻非遗文化根脉，筑牢民族文化自信。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3dab5228c6.webp" alt="1772346108700.png" title="1772346108700.png" />"汝窑天青釉瓷器"></div>
+            <p>在宋代古窑遗址旁，队员见证天青釉色的诞生：匠人选用含铁的本地玛瑙石，经碾磨、淘洗、沉淀制成釉料；采用传统轮制法制坯，精准控制器壁厚度，每毫米差异都会影响釉色呈现。</p>
+            <p>26小时焙烧、世代经验掌控火候，是汝窑“雨过天青”的灵魂。开窑后仅三成作品能达到“青如天、面如玉、蝉翼纹、晨星稀”的传世标准。</p>
+            <p>汝窑传承不仅是技艺延续，更是宋代极简美学向当代生活美学的转化。从古窑到现代工作室，非遗在恪守古法与拥抱创新间保持平衡，展现文明基因的生生不息。</p>
+            <p>本次实践让队员深度理解非遗技法精髓与文化底蕴，感悟中华传统工艺的独特魅力与活力，坚定守护非遗瑰宝、传承中华文脉的初心使命。</p>
+        </div>
+    </div>
+
+    <!-- 2月5日 宣威火腿 -->
+    <div id="day11" class="content-section">
+        <div class="section-title">2月5日｜宣威火腿制作技艺</div>
+        <div class="section-info">地点：云南宣威火腿制造厂</div>
+        <div class="content-text">
+            <p>2026年2月5日，铁道工程学院文脉寻踪寻访团在云南宣威开展“探寻非遗匠心，传承文化根脉”主题实践，探访国家级非遗宣威火腿制作技艺。</p>
+            <div class="img-box"><img src="https://picui.ogmua.cn/s1/2026/03/01/69a3db0ce6f62.webp" alt="d48bef03a31a00715346625a9c09c7b.jpg" title="d48bef03a31a00715346625a9c09c7b.jpg" />"宣威火腿制作"></div>
+            <p>在非遗传承人带领下，队员实地探访生产车间与天然发酵库房，学习修割定型、上盐腌制、堆码翻压等六大核心传统工序，见证火腿从选料到窖藏发酵的完整历程。队员亲手体验搓盐、整形环节，领悟精准把控、顺应自然的工艺精髓。</p>
+            <p>宣威火腿制作技艺始于明代，是滇东北农耕文化的智慧结晶，现为国家级非物质文化遗产，也是春节年俗、祭祀礼仪与待客饮食的重要载体。</p>
+            <p>本次实践让团员直观感受非遗“守正创新、活态传承”的发展脉络，在沉浸式体验中深化文化理解与认同，厚植文化自信，增强了传承保护中华优秀传统文化的使命担当。</p>
+<p>宣威火腿制作与食用习俗源远流长，根植于滇东北高原农耕文化与肉类保存智慧，历史可追溯至明代。当地居民利用盐腌、自然发酵、风干等工艺延长肉类保存时间，逐渐形成风味独特的火腿制作技艺。</p>
+            <p>火腿不仅是日常食材，更是年节祭祀、宴请宾客、家庭团圆的重要食品，象征团圆富足、吉祥兴旺，体现人与自然和谐共生、勤俭持家、敬老待客的乡土伦理与文化记忆。</p>
+
+            <p>如今，宣威火腿制作技艺已列入国家级非物质文化遗产。春节前后，当地家庭仍沿用传统工艺腌制火腿，成为年俗重要组成部分。火腿常用于年夜饭、待客宴席与特色菜肴，是地域饮食文化标志。</p>
+            <p>当地推动“非遗+产业”模式，保留传统作坊，发展现代化生产基地，并通过短视频、直播、电商平台扩大传播与销售。社区与非遗场馆定期开展腌制体验、美食节等活动，推动非遗走进大众生活。</p>
+            <p>火腿同时是情感与礼仪载体：年节馈赠寓意送福送旺，祭祀摆放表达敬祖感恩，聚餐礼仪体现孝道家风。它既是非遗活态传承，也是乡村振兴与文旅融合的重要名片。</p>
+
+                   </div>
+    </div>
+
+      <!-- 页脚 -->
+    <div class="footer">铁道工程学院 · 文脉寻踪非遗寻访团 · 2026社会实践</div>
+</div>
+</body>
+</html>
